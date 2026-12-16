@@ -1375,8 +1375,9 @@ body[data-page="history"] .course-list.compact {
   body[data-page="home"] .hero-actions {
     grid-column: 1;
     grid-row: 4;
-    align-self: center;
+    align-self: start;
     margin: 0;
+    transform: translateY(-20px);
   }
 
   body[data-page="home"] .profile-card {
@@ -1403,6 +1404,18 @@ body[data-page="history"] .course-list.compact {
     grid-template-columns: repeat(2, 180px);
     justify-content: start;
     gap: 10px;
+    min-height: 58px;
+    margin: -82px 0 24px;
+  }
+}
+
+@media (min-width: 961px) and (max-width: 1200px) {
+  body[data-page="home"] .hero-actions {
+    transform: none;
+  }
+
+  body[data-page="home"] .stats {
+    margin-top: -62px;
   }
 }
 
