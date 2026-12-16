@@ -447,7 +447,7 @@ h1 {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   margin: 0 0 12px;
   position: relative;
@@ -509,6 +509,39 @@ h1 {
 
 .stat-card .stat-archive {
   color: var(--gold-deep);
+}
+
+.stat-card.stat-news {
+  border: 1px solid var(--gold-deep);
+  border-top: 2px solid var(--gold-deep);
+  background: linear-gradient(160deg, var(--gold-soft) 0%, var(--gold) 100%);
+  box-shadow: 0 8px 20px rgba(148, 114, 47, 0.28);
+}
+
+.stat-card.stat-news:hover {
+  border-color: var(--gold);
+  background: var(--gold-soft);
+}
+
+.stat-card.stat-news .stat-news-label {
+  color: var(--navy);
+  font-size: 1.06rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.stat-card.stat-news strong {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.stat-card.stat-news:hover strong {
+  transform: translateX(3px);
 }
 
 /* ---------- History hero ---------- */
@@ -1401,7 +1434,7 @@ body[data-page="history"] .course-list.compact {
   }
 
   body[data-page="home"] .stats {
-    grid-template-columns: repeat(2, 180px);
+    grid-template-columns: 180px 180px 190px;
     justify-content: start;
     gap: 10px;
     min-height: 58px;
@@ -1464,7 +1497,47 @@ body[data-page="history"] .course-list.compact {
   }
 
   .stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .stat-card {
+    gap: 4px;
+    padding: 8px 8px;
+  }
+
+  .stat-card strong {
+    font-size: 1.32rem;
+  }
+
+  .stat-card span {
+    font-size: 0.88rem;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .stat-card.stat-news {
+    border: 1px solid var(--gold);
+    border-top: 2px solid var(--gold);
+    background: linear-gradient(160deg, var(--navy-3) 0%, var(--navy) 100%);
+    box-shadow: 0 8px 20px rgba(10, 22, 40, 0.24);
+  }
+
+  .stat-card.stat-news:hover {
+    border-color: var(--gold-soft);
+    background: linear-gradient(160deg, #1d3358 0%, #0d1b32 100%);
+  }
+
+  .stat-card.stat-news .stat-news-label {
+    color: var(--ivory);
+    font-size: 0.88rem;
+    font-weight: 800;
+    letter-spacing: 0;
+  }
+
+  .stat-card.stat-news strong {
+    color: var(--gold-soft);
+    font-size: 1.12rem;
   }
 
   .hero-actions {

@@ -344,6 +344,7 @@ function renderStats(courses, open, active, past) {
   target.innerHTML = `
     <a class="stat-card" href="#open-section"><span class="stat-open">모집중</span><strong>${open.length}</strong></a>
     <a class="stat-card" href="#active-section"><span class="stat-now">진행중</span><strong>${active.length}</strong></a>
+    <a class="stat-card stat-news" href="https://imaimd1308-cell.github.io/sidinol-news/"><span class="stat-news-label">오늘 뉴스</span><strong>→</strong></a>
   `;
 }
 
