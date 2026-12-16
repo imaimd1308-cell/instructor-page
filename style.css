@@ -1320,6 +1320,92 @@ body[data-page="history"] .course-list.compact {
   background: #f6efe0;
 }
 
+@media (min-width: 961px) {
+  body[data-page="home"] .hero {
+    min-height: 0;
+    padding: 8px 0 20px;
+  }
+
+  body[data-page="home"] .hero-grid {
+    grid-template-columns: minmax(0, 1fr) 320px;
+    grid-template-rows: auto auto 1fr auto;
+    column-gap: 44px;
+    row-gap: 14px;
+    align-items: start;
+  }
+
+  body[data-page="home"] .hero-copy,
+  body[data-page="home"] .lead-row {
+    display: contents;
+  }
+
+  body[data-page="home"] .hero-copy > .eyebrow {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    letter-spacing: 0;
+  }
+
+  body[data-page="home"] .hero-copy > h1 {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 52px;
+    line-height: 1.18;
+    letter-spacing: 0;
+  }
+
+  body[data-page="home"] .lead {
+    grid-column: 1;
+    grid-row: 3;
+    padding-top: 4px;
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  body[data-page="home"] .hero-photo {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    justify-self: center;
+    align-self: center;
+    width: 160px;
+    height: 204px;
+    min-height: 0;
+  }
+
+  body[data-page="home"] .hero-actions {
+    grid-column: 1;
+    grid-row: 4;
+    align-self: center;
+    margin: 0;
+  }
+
+  body[data-page="home"] .profile-card {
+    grid-column: 2;
+    grid-row: 4;
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    transform: none;
+    box-shadow: none;
+  }
+
+  body[data-page="home"] .profile-links {
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  body[data-page="home"] .profile-links > * {
+    flex-shrink: 0;
+  }
+
+  body[data-page="home"] .stats {
+    grid-template-columns: repeat(2, 180px);
+    justify-content: start;
+    gap: 10px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;
