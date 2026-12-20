@@ -224,14 +224,14 @@ function featuredApply(course) {
   }
 
   if (course.applyLink) {
-    return `<div class="modal-apply-card"><span>신청 바로가기</span><a class="apply-button" href="${course.applyLink}" target="_blank" rel="noreferrer">${applyState.label}</a></div>`;
+    return `<div class="modal-apply-card"><a class="apply-button" href="${escapeHtml(course.applyLink)}" target="_blank" rel="noreferrer">${applyState.label}</a></div>`;
   }
 
   if (course.applyMethod) {
-    return `<div class="modal-apply-card"><span>신청 방법</span><button class="apply-button" type="button" data-message="${course.applyMethod}">${applyState.label}</button><p>${escapeHtml(course.applyMethod)}</p></div>`;
+    return `<div class="modal-apply-card"><button class="apply-button" type="button" data-message="${escapeHtml(course.applyMethod)}">${applyState.label}</button></div>`;
   }
 
-  return "";
+  return `<div class="modal-apply-card"><button class="apply-button muted" type="button" disabled>신청 안내 준비 중</button></div>`;
 }
 
 function openFeaturedModal(course) {
@@ -344,7 +344,7 @@ function renderStats(courses, open, active, past) {
   target.innerHTML = `
     <a class="stat-card" href="#open-section"><span class="stat-open">모집중</span><strong>${open.length}</strong></a>
     <a class="stat-card" href="#active-section"><span class="stat-now">진행중</span><strong>${active.length}</strong></a>
-    <a class="stat-card stat-news" href="https://imaimd1308-cell.github.io/sidinol-news/"><span class="stat-news-label">오늘 뉴스</span><strong>→</strong></a>
+    <a class="stat-card stat-news" href="https://imaimd1308-cell.github.io/sidinol-news/"><span class="stat-news-label">오늘의 뉴스</span><strong>→</strong></a>
   `;
 }
 
