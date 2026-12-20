@@ -1438,7 +1438,11 @@ body[data-page="history"] .course-list.compact {
     justify-content: start;
     gap: 10px;
     min-height: 58px;
-    margin: -82px 0 24px;
+    margin: 0 0 24px;
+  }
+
+  body[data-page="home"] .featured-course-preview[hidden] + .stats {
+    margin-top: -82px;
   }
 }
 
@@ -1447,7 +1451,7 @@ body[data-page="history"] .course-list.compact {
     transform: none;
   }
 
-  body[data-page="home"] .stats {
+  body[data-page="home"] .featured-course-preview[hidden] + .stats {
     margin-top: -62px;
   }
 }
